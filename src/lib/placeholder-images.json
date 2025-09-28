@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "pizza-1",
+      "description": "A delicious margherita pizza.",
+      "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzU4OTI4MTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "burger-1",
+      "description": "A classic beef burger with cheese.",
+      "imageUrl": "https://images.unsplash.com/photo-1619901282828-7cbde1c89884?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGVlc2VidXJnZXJ8ZW58MHx8fHwxNzU4OTcwNjc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheeseburger"
+    },
+    {
+      "id": "sushi-1",
+      "description": "A fresh selection of salmon sushi.",
+      "imageUrl": "https://images.unsplash.com/photo-1611143669185-af224c5e3252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHBsYXR0ZXJ8ZW58MHx8fHwxNzU5MDMwMzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "salad-1",
+      "description": "A healthy Greek salad.",
+      "imageUrl": "https://images.unsplash.com/photo-1659270156961-323ea2afcd0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxncmVlayUyMHNhbGFkfGVufDB8fHx8MTc1ODk3MDA2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "greek salad"
+    },
+    {
+      "id": "pasta-1",
+      "description": "Creamy carbonara pasta.",
+      "imageUrl": "https://images.unsplash.com/photo-1719250726371-b4076d48ce6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJib25hcmElMjBwYXN0YXxlbnwwfHx8fDE3NTkwMzAzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "carbonara pasta"
+    },
+    {
+      "id": "dessert-1",
+      "description": "Rich chocolate lava cake.",
+      "imageUrl": "https://images.unsplash.com/photo-1586985289906-406988974504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaG9jb2xhdGUlMjBjYWtlfGVufDB8fHx8MTc1OTAxNTM4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate cake"
+    },
+    {
+      "id": "drink-1",
+      "description": "Iced lemon tea.",
+      "imageUrl": "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpY2VkJTIwdGVhfGVufDB8fHx8MTc1OTAxNTM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iced tea"
+    },
+    {
+      "id": "sandwich-1",
+      "description": "A classic club sandwich.",
+      "imageUrl": "https://images.unsplash.com/photo-1665233272941-ae681d11fc06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbHViJTIwc2FuZHdpY2h8ZW58MHx8fHwxNzU5MDE1Mzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "club sandwich"
+    },
+    {
+      "id": "pizza-2",
+      "description": "A spicy pepperoni pizza.",
+      "imageUrl": "https://images.unsplash.com/photo-1602658014714-26b99d5a45cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXBwZXJvbmklMjBwaXp6YXxlbnwwfHx8fDE3NTg5NDc4OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pepperoni pizza"
+    },
+    {
+      "id": "burger-2",
+      "description": "A crispy chicken burger.",
+      "imageUrl": "https://images.unsplash.com/photo-1671106571674-a89083d27e60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlja2VuJTIwYnVyZ2VyfGVufDB8fHx8MTc1ODkyNTUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken burger"
+    }
+  ]
 }
